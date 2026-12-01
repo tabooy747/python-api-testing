@@ -1,5 +1,7 @@
 # Python API Request Helper with Unit Tests
 
+[![Tests](https://github.com/tabooy747/python-api-testing/actions/workflows/tests.yml/badge.svg)](https://github.com/tabooy747/python-api-testing/actions/workflows/tests.yml)
+
 A self-directed learning project (2026) where I built a reusable Python helper for making HTTP API requests and wrote a full `unittest` suite for it, using mocking so the tests never touch a real network.
 
 ## What it does
